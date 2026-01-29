@@ -1,0 +1,8 @@
+{
+  "projectId": "46a37d25-5762-4910-876a-646f6faa8bbf",
+  "createdAt": 1769157544471,
+  "version": "1.0",
+  "startupCommands": [
+    "node server.js"
+  ]
+}
